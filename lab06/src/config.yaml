@@ -1,0 +1,19 @@
+seed: 42
+model: cnn
+data_dir: data
+results_dir: results
+experiment_name: Lab06_FashionMNIST
+
+baseline_epochs: 5
+worker_study: [0, 1, 2, 4, 8]
+batch_study: [32, 64, 128, 256, 512]
+
+batch_study_epochs: 5
+scheduler_study_epochs: 10
+accumulation_epochs: 5
+resume_epochs: 6
+resume_at: 3
+
+adam_lr: 0.001
+sgd_lr: 0.05
+momentum: 0.9

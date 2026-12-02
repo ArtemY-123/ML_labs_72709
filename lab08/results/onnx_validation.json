@@ -1,0 +1,8 @@
+{
+  "validation_images": 32,
+  "max_absolute_error": 5.7220458984375e-06,
+  "absolute_tolerance": 0.0001,
+  "passed": true,
+  "latency_ms": 0.23120000059861923,
+  "size_kib": 4008.65625
+}

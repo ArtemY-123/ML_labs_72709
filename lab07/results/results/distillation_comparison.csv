@@ -1,0 +1,4 @@
+Model,Test accuracy (%),Parameters,Checkpoint size (KiB),Median CPU latency (ms/image)
+Teacher (baseline),90.77,1025866,4010.8310546875,0.7014900000285706
+Plain student,89.67,99550,392.3994140625,0.2734430000054999
+Distilled student,89.05,99550,392.4541015625,0.26932599999781814

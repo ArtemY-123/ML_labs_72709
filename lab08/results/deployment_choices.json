@@ -1,0 +1,10 @@
+{
+  "edge_mobile_minimum_accuracy_pct": 89.77,
+  "tinyml_checkpoint_budget_kib": 256,
+  "cloud": "pruned_plus_quant",
+  "edge": "pruned_plus_quant",
+  "mobile": "pruned_plus_quant",
+  "tinyml_candidate": "distilled_plus_quant",
+  "benchmark": "CPU, one thread, one test image per timed inference",
+  "note": "The TinyML candidate needs runtime, flash, and working RAM checks on the target device."
+}
