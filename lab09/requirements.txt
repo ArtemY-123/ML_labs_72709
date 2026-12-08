@@ -1,0 +1,7 @@
+codecarbon==2.4.2
+matplotlib==3.9.0
+numpy==1.26.4
+onnxruntime==1.18.0
+psutil==5.9.8
+torch==2.3.1
+torchvision==0.18.1
