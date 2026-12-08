@@ -1,0 +1,2 @@
+{"time": "2026-12-08T14:56:10.200755+00:00", "event": "drift_check", "feature": "mean_pixel_intensity", "window_size": 200, "reference_size": 1000, "ks_statistic": 0.06499999999999995, "p_value": 0.4614149625535593, "p_threshold": 0.01}
+{"time": "2026-12-08T14:56:11.665758+00:00", "event": "drift_alert", "feature": "mean_pixel_intensity", "window_size": 200, "reference_size": 1000, "ks_statistic": 0.815, "p_value": 1.2483174544238955e-121, "p_threshold": 0.01}
